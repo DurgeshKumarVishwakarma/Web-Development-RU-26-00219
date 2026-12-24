@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive calculator built with JavaScript">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Simple Calculator</h1>
+
+    <label for="first">First number</label>
+    <input type="number" id="first" step="any" inputmode="decimal">
+
+    <label for="second">Second number</label>
+    <input type="number" id="second" step="any" inputmode="decimal">
+
+    <div class="buttons">
+      <button type="button" id="add">+ Add</button>
+      <button type="button" id="subtract">&minus; Subtract</button>
+      <button type="button" id="multiply">&times; Multiply</button>
+      <button type="button" id="divide">&divide; Divide</button>
+    </div>
+
+    <p id="result" role="status">Result will appear here</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

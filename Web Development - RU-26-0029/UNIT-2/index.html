@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Online registration form for a college tech event">
+  <title>TechFest Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>TechFest Registration</h1>
+      <p>A one-day college event with coding, design and quiz contests. Register below to take part.</p>
+    </header>
+
+    <form id="registration-form">
+      <label for="name">Participant name</label>
+      <input type="text" id="name" name="name" minlength="3" autocomplete="name" required>
+
+      <label for="email">Email address</label>
+      <input type="email" id="email" name="email" autocomplete="email" required>
+
+      <label for="phone">Phone number</label>
+      <input type="tel" id="phone" name="phone" pattern="[6-9][0-9]{9}" maxlength="10"
+             title="Enter a 10-digit mobile number starting with 6, 7, 8 or 9" autocomplete="tel-national" required>
+
+      <label for="dob">Date of birth</label>
+      <input type="date" id="dob" name="dob" min="1980-01-01" max="2012-12-31" required>
+
+      <label for="category">Event category</label>
+      <select id="category" name="category" required>
+        <option value="">Select a category</option>
+        <option>Coding Contest</option>
+        <option>Web Design</option>
+        <option>Technical Quiz</option>
+        <option>Project Exhibition</option>
+      </select>
+
+      <label class="check">
+        <input type="checkbox" name="terms" required>
+        I accept the event terms and conditions.
+      </label>
+
+      <div class="actions">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </div>
+      <p id="message" role="status"></p>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
